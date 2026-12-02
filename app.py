@@ -6,3 +6,4 @@ b = 20
 result = a + b
 
 print("Addition:", result)
+print("GitHub Actions automation is working!")
